@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<!-- Declaración del documento HTML5 -->
+<html lang="es">
+
+<head>
+
+<!-- Configuración de caracteres -->
+<meta charset="UTF-8">
+
+<!-- Hace que la página sea responsive -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Título de la pestaña -->
+<title>Landing Page</title>
+
+<!-- Conexión con Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- BARRA DE NAVEGACIÓN -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+<div class="container">
+
+<!-- Nombre o logo del sitio -->
+<a class="navbar-brand">
+GymFit
+</a>
+
+<!-- Botón hamburguesa para celulares -->
+<button 
+class="navbar-toggler"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<!-- Menú colapsable -->
+<div class="collapse navbar-collapse" id="menu">
+
+<!-- Lista de opciones -->
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link">Inicio</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link">Planes</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link">Contacto</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!--CARRUSEL DE IMÁGENES-->
+
+<div id="carrusel" class="carousel slide">
+
+<div class="carousel-inner">
+
+<!-- Primera imagen activa -->
+<div class="carousel-item active">
+
+<img 
+src="https://picsum.photos/1200/400?1"
+class="d-block w-100">
+
+</div>
+
+<!-- Segunda imagen -->
+<div class="carousel-item">
+
+<img 
+src="https://picsum.photos/1200/400?2"
+class="d-block w-100">
+
+</div>
+
+</div>
+
+<!-- Botón anterior -->
+<button 
+class="carousel-control-prev"
+data-bs-target="#carrusel"
+data-bs-slide="prev">
+
+<span class="carousel-control-prev-icon"></span>
+
+</button>
+
+<!-- Botón siguiente -->
+<button 
+class="carousel-control-next"
+data-bs-target="#carrusel"
+data-bs-slide="next">
+
+<span class="carousel-control-next-icon"></span>
+
+</button>
+
+</div>
+
+<!--SECCIÓN PRINCIPAL -->
+
+<div class="container text-center mt-5">
+
+<!-- Título principal -->
+<h1>Entrená con nosotros</h1>
+
+<!-- Texto descriptivo -->
+<p>
+El mejor gimnasio de Mendoza
+</p>
+
+<!-- Botón que abre el modal -->
+<button 
+class="btn btn-primary"
+data-bs-toggle="modal"
+data-bs-target="#miModal">
+
+Ver más
+
+</button>
+
+</div>
+
+<!-- MODAL / VENTANA EMERGENTE -->
+
+<div class="modal fade" id="miModal">
+
+<div class="modal-dialog">
+
+<div class="modal-content">
+
+<!-- Encabezado del modal -->
+<div class="modal-header">
+
+<h5 class="modal-title">
+Información
+</h5>
+
+<!-- Botón para cerrar -->
+<button 
+class="btn-close"
+data-bs-dismiss="modal">
+
+</button>
+
+</div>
+
+<!-- Contenido del modal -->
+<div class="modal-body">
+
+<p>
+Promoción disponible este mes.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Script de Bootstrap para funcionalidades -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

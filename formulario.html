@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+
+<!-- Declaración del tipo de documento HTML5 -->
+<html lang="es">
+
+<head>
+
+<!-- Configuración de caracteres -->
+<meta charset="UTF-8">
+
+<!-- Hace que la página sea responsive en celulares -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Título que aparece en la pestaña -->
+<title>Formulario</title>
+
+<!-- Enlace a Bootstrap para usar estilos prediseñados -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<!-- Fondo oscuro de la página -->
+<body class="bg-dark">
+
+<!-- Contenedor principal con margen superior -->
+<div class="container mt-5">
+
+<!-- Tarjeta Bootstrap -->
+<div class="card p-4">
+
+<!-- Título principal -->
+<h1 class="text-center mb-4">
+Formulario de Registro
+</h1>
+
+<!-- Inicio del formulario -->
+<form id="miFormulario">
+
+<!-- Campo nombre -->
+<div class="mb-3">
+
+<!-- Etiqueta del input -->
+<label>Nombre</label>
+
+<!-- Input de texto obligatorio -->
+<input 
+type="text"
+class="form-control"
+required>
+
+</div>
+
+<!-- Campo email -->
+<div class="mb-3">
+
+<!-- Etiqueta del input -->
+<label>Email</label>
+
+<!-- Input tipo email con validación automática -->
+<input 
+type="email"
+class="form-control"
+required>
+
+</div>
+
+<!-- Campo contraseña -->
+<div class="mb-3">
+
+<!-- Etiqueta del input -->
+<label>Contraseña</label>
+
+<!-- Input tipo password -->
+ <!-- Minimo de 6 caracteres-->
+  <!-- Campo obligatorio -->
+<input 
+type="password"
+class="form-control"
+minlength="6"
+
+required>
+
+</div>
+
+<!-- Botón de envío -->
+<button class="btn btn-primary w-100">
+Enviar
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<!-- Conexión con archivo JavaScript -->
+<script src="script.js"></script>
+
+</body>
+
+</html>

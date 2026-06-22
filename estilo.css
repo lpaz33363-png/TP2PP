@@ -1,0 +1,119 @@
+/* ESTILOS GENERALES*/
+
+body{
+
+/* Fuente principal de la página */
+font-family: Arial;
+
+/* Espaciado interno */
+padding: 30px;
+
+/* Color de fondo */
+background: #f2f2f2;
+
+}
+
+/* ESTILOS DEL INPUT*/
+
+input{
+
+/* Espaciado interno del campo */
+padding: 10px;
+
+/* Borde gris */
+border: 2px solid gray;
+
+}
+
+/* Cuando el usuario hace click en el input */
+input:focus{
+
+/* Cambia el borde a azul */
+border: 2px solid blue;
+
+/* Elimina el borde automático del navegador */
+outline: none;
+
+}
+
+/* ESTILOS DEL BOTÓN*/
+
+button{
+
+/* Espaciado interno */
+padding: 15px 30px;
+
+/* Fondo azul */
+background: blue;
+
+/* Texto blanco */
+color: white;
+
+/* Elimina el borde */
+border: none;
+
+/* Cambia el cursor a mano */
+cursor: pointer;
+
+/* Sombra para efecto 3D */
+box-shadow: 0 5px 0 darkblue;
+
+/* Animación suave */
+transition: 0.2s;
+
+}
+
+/* Cuando se presiona el botón */
+button:active{
+
+/* Mueve el botón hacia abajo */
+transform: translateY(5px);
+
+/* Elimina la sombra */
+box-shadow: 0 0 0 darkblue;
+
+}
+
+/* ESTILOS DE LOS ENLACES*/
+
+a{
+
+/* Elimina el subrayado */
+text-decoration: none;
+
+/* Color del texto */
+color: black;
+
+/* Tamaño del texto */
+font-size: 20px;
+
+/* Animación suave */
+transition: 0.3s;
+
+}
+
+/* Cuando el mouse pasa sobre el enlace */
+a:hover{
+
+/* Cambia el color a rojo */
+color: red;
+
+}
+
+/* ACORDEÓN*/
+
+.acordeon{
+
+/* Margen superior */
+margin-top: 30px;
+
+/* Espaciado interno */
+padding: 20px;
+
+/* Fondo blanco */
+background: white;
+
+/* Bordes redondeados */
+border-radius: 10px;
+
+}
